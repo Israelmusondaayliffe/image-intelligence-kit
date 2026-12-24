@@ -1,0 +1,6 @@
+interface:
+  display_name: "Complex Edit Planner"
+  short_description: "Split a big edit into ordered steps with checkpoints"
+  default_prompt: "Use $complex-edit-planner to plan this edit as ordered steps with a check after each."
+policy:
+  allow_implicit_invocation: true

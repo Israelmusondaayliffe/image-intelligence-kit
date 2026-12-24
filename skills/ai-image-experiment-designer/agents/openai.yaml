@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Image Experiment Designer"
+  short_description: "Design a fair comparison of image methods on a budget"
+  default_prompt: "Use $ai-image-experiment-designer to design a fair test of these two prompts with ten images."
+policy:
+  allow_implicit_invocation: true

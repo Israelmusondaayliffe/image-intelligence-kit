@@ -1,0 +1,6 @@
+interface:
+  display_name: "AI Image Artifact Detector"
+  short_description: "List the visible defects in an image and why they matter"
+  default_prompt: "Use $ai-image-artifact-detector to find the visible defects in this image."
+policy:
+  allow_implicit_invocation: true

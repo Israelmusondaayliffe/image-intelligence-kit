@@ -1,0 +1,6 @@
+interface:
+  display_name: "Character DNA Architect"
+  short_description: "Write a reusable guide that keeps a character the same"
+  default_prompt: "Use $character-dna-architect to build a character guide from these reference images."
+policy:
+  allow_implicit_invocation: true

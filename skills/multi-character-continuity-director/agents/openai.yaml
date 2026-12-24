@@ -1,0 +1,6 @@
+interface:
+  display_name: "Multi-Character Continuity Director"
+  short_description: "Keep each person in a group scene distinct and steady"
+  default_prompt: "Use $multi-character-continuity-director to keep these three characters consistent across this sequence."
+policy:
+  allow_implicit_invocation: true

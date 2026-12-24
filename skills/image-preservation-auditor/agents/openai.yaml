@@ -1,0 +1,6 @@
+interface:
+  display_name: "Image Preservation Auditor"
+  short_description: "Check what an edit changed beyond what you asked for"
+  default_prompt: "Use $image-preservation-auditor to compare the original and the edit and list what else changed."
+policy:
+  allow_implicit_invocation: true

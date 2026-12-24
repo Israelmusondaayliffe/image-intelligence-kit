@@ -1,0 +1,6 @@
+interface:
+  display_name: "Selective Visual Transfer"
+  short_description: "Carry over only the changes you choose to a new image"
+  default_prompt: "Use $selective-visual-transfer to take only the lighting change from this before and after pair."
+policy:
+  allow_implicit_invocation: true

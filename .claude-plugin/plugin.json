@@ -1,0 +1,10 @@
+{
+  "name": "image-intelligence-kit",
+  "version": "0.1.0",
+  "description": "Eighteen standalone skills for people who make images with AI. They read references, keep characters consistent, plan and audit edits, find defects, and design fair comparisons. The kit plans and checks. It generates nothing by itself.",
+  "author": { "name": "Israel Ayliffe" },
+  "homepage": "https://github.com/Israelmusondaayliffe/image-intelligence-kit",
+  "repository": "https://github.com/Israelmusondaayliffe/image-intelligence-kit",
+  "license": "MIT",
+  "keywords": ["images", "image editing", "image prompts", "character consistency", "references", "audit"]
+}

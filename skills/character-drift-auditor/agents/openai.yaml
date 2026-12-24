@@ -1,0 +1,6 @@
+interface:
+  display_name: "Character Drift Auditor"
+  short_description: "Find where a character changed between versions"
+  default_prompt: "Use $character-drift-auditor to compare these versions and tell me where the character drifted."
+policy:
+  allow_implicit_invocation: true

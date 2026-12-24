@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "image-intelligence-kit",
+  "version": "0.1.0",
+  "description": "Eighteen standalone skills for people who make images with AI. They read references, keep characters consistent, plan and audit edits, find defects, and design fair comparisons. The kit plans and checks. It generates nothing by itself."
+}

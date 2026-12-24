@@ -1,0 +1,6 @@
+interface:
+  display_name: "Reference Image Analyzer"
+  short_description: "Break one reference image into a reusable brief"
+  default_prompt: "Use $reference-image-analyzer to break down this reference image so I can recreate its look."
+policy:
+  allow_implicit_invocation: true

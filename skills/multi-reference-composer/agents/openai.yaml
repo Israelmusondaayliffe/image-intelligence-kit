@@ -1,0 +1,6 @@
+interface:
+  display_name: "Multi-Reference Composer"
+  short_description: "Give each reference image one job in a single scene"
+  default_prompt: "Use $multi-reference-composer to combine these references and say what each one controls."
+policy:
+  allow_implicit_invocation: true

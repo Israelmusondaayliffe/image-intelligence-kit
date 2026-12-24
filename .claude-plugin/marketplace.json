@@ -1,0 +1,8 @@
+{
+  "name": "image-intelligence-kit",
+  "description": "Image Intelligence Kit: 18 skills for planning, checking and repairing AI images in Claude Code, Codex and Antigravity.",
+  "owner": { "name": "Israel Ayliffe" },
+  "plugins": [
+    { "name": "image-intelligence-kit", "source": "./", "description": "Read references, keep characters consistent, plan and audit edits, find defects and design fair comparisons." }
+  ]
+}

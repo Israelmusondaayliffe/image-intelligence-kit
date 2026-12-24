@@ -1,0 +1,6 @@
+interface:
+  display_name: "Photographic Look Developer"
+  short_description: "Turn a photographic look into grading steps or a prompt"
+  default_prompt: "Use $photographic-look-developer to turn this look into grading steps I can repeat."
+policy:
+  allow_implicit_invocation: true

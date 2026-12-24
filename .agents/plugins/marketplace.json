@@ -1,0 +1,12 @@
+{
+  "name": "image-intelligence-kit",
+  "interface": { "displayName": "Image Intelligence Kit" },
+  "plugins": [
+    {
+      "name": "image-intelligence-kit",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Image Generation Failure Analyst"
+  short_description: "Rank why an image missed the goal and plan one retry"
+  default_prompt: "Use $image-generation-failure-analyst to explain why this result missed my brief and plan one retry."
+policy:
+  allow_implicit_invocation: true

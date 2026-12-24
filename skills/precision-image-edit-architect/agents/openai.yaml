@@ -1,0 +1,6 @@
+interface:
+  display_name: "Precision Image Edit Architect"
+  short_description: "Write one controlled edit and what it must not touch"
+  default_prompt: "Use $precision-image-edit-architect to write an edit prompt that changes only the coat color."
+policy:
+  allow_implicit_invocation: true

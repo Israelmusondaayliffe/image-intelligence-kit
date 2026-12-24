@@ -1,0 +1,6 @@
+interface:
+  display_name: "Visual Instruction Architect"
+  short_description: "Design marks and overlays that show where to edit"
+  default_prompt: "Use $visual-instruction-architect to design marks that show the model where to edit this image."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+{
+  "name": "image-intelligence-kit",
+  "version": "0.1.0",
+  "description": "Eighteen standalone skills for people who make images with AI. They read references, keep characters consistent, plan and audit edits, find defects, and design fair comparisons. The kit plans and checks. It generates nothing by itself.",
+  "author": { "name": "Israel Ayliffe" },
+  "homepage": "https://github.com/Israelmusondaayliffe/image-intelligence-kit",
+  "repository": "https://github.com/Israelmusondaayliffe/image-intelligence-kit",
+  "license": "MIT",
+  "keywords": ["images", "image editing", "image prompts", "character consistency", "references", "audit"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Image Intelligence Kit",
+    "shortDescription": "Plan, check and repair AI images",
+    "longDescription": "Eighteen standalone skills for people who make images with AI. They break down reference images, keep characters consistent, write controlled edits, audit what an edit changed, find visible defects and design fair comparisons. Each skill returns a plan, a prompt or a checked finding. The kit generates no images by itself. One optional tool counts changed pixels outside a mask.",
+    "developerName": "Israel Ayliffe",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "defaultPrompt": [
+      "I asked for a new coat color. What else changed?",
+      "Break down this reference image so I can recreate it",
+      "Why does this portrait look fake, and how do I fix it?"
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

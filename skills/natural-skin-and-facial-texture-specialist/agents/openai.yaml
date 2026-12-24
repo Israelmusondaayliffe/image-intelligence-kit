@@ -1,0 +1,6 @@
+interface:
+  display_name: "Natural Skin and Facial Texture Specialist"
+  short_description: "Check skin texture in a portrait and plan local fixes"
+  default_prompt: "Use $natural-skin-and-facial-texture-specialist to check the skin in this portrait and plan the fixes."
+policy:
+  allow_implicit_invocation: true

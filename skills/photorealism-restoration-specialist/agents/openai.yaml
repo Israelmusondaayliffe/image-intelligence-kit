@@ -1,0 +1,6 @@
+interface:
+  display_name: "Photorealism Restoration Specialist"
+  short_description: "Plan careful repairs for a photo that looks synthetic"
+  default_prompt: "Use $photorealism-restoration-specialist to plan repairs that make this image look like a real photo."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Physical Realism and Causality Inspector"
+  short_description: "Work out what else must change when one thing changes"
+  default_prompt: "Use $physical-realism-and-causality-inspector to check what else should change if I move this lamp."
+policy:
+  allow_implicit_invocation: true
